@@ -1,0 +1,28 @@
+\begin{table}[!t]
+\centering
+\caption{Global SHAP feature importance for read_margin_mv.}
+\label{tab:xai_shap_importance_read_margin_mv}
+\footnotesize
+\begin{tabular}{lrrr}
+\toprule
+feature & mean\_abs\_shap & mean\_shap & importance\_pct \\
+\midrule
+num\_\_cbl\_ratio & 13.66 & 0.9813 & 13.50 \\
+num\_\_vdd & 10.81 & 0.9678 & 10.68 \\
+num\_\_vblpre\_ratio & 6.694 & 0.4701 & 6.614 \\
+num\_\_vwl\_boost & 6.618 & 2.829 & 6.539 \\
+num\_\_charge\_share\_ratio & 6.581 & 0.4872 & 6.503 \\
+num\_\_vwl\_overdrive & 4.551 & 1.997 & 4.497 \\
+num\_\_t\_write\_pulse & 4.414 & -2.903 & 4.362 \\
+num\_\_vgs\_retention & 4.369 & -0.03902 & 4.317 \\
+num\_\_cs & 4.175 & 0.4390 & 4.125 \\
+cat\_\_corner\_FF & 4.080 & 3.713 & 4.032 \\
+cat\_\_corner\_FS & 3.829 & 3.389 & 3.784 \\
+cat\_\_corner\_TT & 3.739 & 3.287 & 3.694 \\
+cat\_\_corner\_SF & 3.667 & 3.289 & 3.623 \\
+num\_\_temperature\_c & 3.598 & 0.2318 & 3.556 \\
+cat\_\_corner\_SS & 3.570 & 2.533 & 3.527 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Explainer: PermutationExplainer (model-agnostic).
+\end{table}

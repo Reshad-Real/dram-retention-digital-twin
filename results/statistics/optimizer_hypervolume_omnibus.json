@@ -1,0 +1,8 @@
+{
+  "test": "friedman",
+  "statistic": 144.0322580645161,
+  "p_value": 2.48493464622078e-29,
+  "n_blocks": 31,
+  "k_treatments": 6,
+  "kendalls_w": 0.9292403746097813
+}

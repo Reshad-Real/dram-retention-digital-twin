@@ -1,0 +1,27 @@
+\begin{table}[!t]
+\centering
+\caption{Mean Friedman ranks of the surrogate models for energy_per_access_fj (lower is better).}
+\label{tab:statistics_surrogate_ranks_surrogate_energy_per_access_fj}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+group & mean\_rank & rank\_position \\
+\midrule
+mlp\_deep & 1 & 1 \\
+mlp & 2 & 2 \\
+catboost & 3 & 3 \\
+lightgbm & 4 & 4 \\
+hist\_gbr & 5.200 & 5 \\
+xgboost & 5.800 & 6 \\
+poly2\_ridge & 7 & 7 \\
+gpr & 8 & 8 \\
+random\_forest & 9 & 9 \\
+extra\_trees & 10 & 10 \\
+svr\_rbf & 11 & 11 \\
+knn & 12.40 & 12 \\
+ridge & 13.20 & 13 \\
+elasticnet & 13.40 & 14 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Friedman p = 8.135e-09; Nemenyi critical difference = 8.874 at alpha = 0.05.
+\end{table}

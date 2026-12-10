@@ -1,0 +1,74 @@
+{
+  "45-nm LP (campaign)": {
+    "best_worstcase_ms": 11.448876472878622,
+    "best_worstcase_feasible_ms": 11.448876472878622,
+    "best_125C_ms": 11.448876472878622,
+    "n_feasible_designs": 12,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 1.0
+  },
+  "GMIN 1e-18, no shunt": {
+    "best_worstcase_ms": 11.454467428069437,
+    "best_worstcase_feasible_ms": 11.454467428069437,
+    "best_125C_ms": 11.454467428069437,
+    "n_feasible_designs": 12,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 1.0004645678521786
+  },
+  "L x 3": {
+    "best_worstcase_ms": 8.406203355128275,
+    "best_worstcase_feasible_ms": 8.368603716223516,
+    "best_125C_ms": 8.406203355128275,
+    "n_feasible_designs": 4,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 0.7385952161053495
+  },
+  "PF x1": {
+    "best_worstcase_ms": 11.402847709815905,
+    "best_worstcase_feasible_ms": 11.402847709815905,
+    "best_125C_ms": 11.402847709815905,
+    "n_feasible_designs": 12,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 0.9972010593429183
+  },
+  "PF x10": {
+    "best_worstcase_ms": 11.039157852622752,
+    "best_worstcase_feasible_ms": 11.039157852622752,
+    "best_125C_ms": 11.039157852622752,
+    "n_feasible_designs": 12,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 0.9737924685087433
+  },
+  "R 1e14": {
+    "best_worstcase_ms": 11.438431308738238,
+    "best_worstcase_feasible_ms": 11.438431308738238,
+    "best_125C_ms": 11.438431308738238,
+    "n_feasible_designs": 12,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 0.9991501242630556
+  },
+  "VBB = -0.3 V": {
+    "best_worstcase_ms": 10.927696962528302,
+    "best_worstcase_feasible_ms": 10.927696962528302,
+    "best_125C_ms": 10.927696962528302,
+    "n_feasible_designs": 12,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 0.953273408269349
+  },
+  "VBB = -0.6 V": {
+    "best_worstcase_ms": 10.365004501148753,
+    "best_worstcase_feasible_ms": 10.365004501148753,
+    "best_125C_ms": 10.365004501148753,
+    "n_feasible_designs": 11,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 0.9030499825796103
+  },
+  "VBB = -0.6 V, L x 3": {
+    "best_worstcase_ms": 7.138787032398027,
+    "best_worstcase_feasible_ms": 0.5654049814072526,
+    "best_125C_ms": 7.138787032398027,
+    "n_feasible_designs": 3,
+    "any_ge_128ms_at_125C": false,
+    "median_ratio_to_campaign_125C": 0.5881958220227081
+  }
+}

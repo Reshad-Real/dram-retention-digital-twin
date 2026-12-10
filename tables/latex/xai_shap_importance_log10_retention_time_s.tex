@@ -1,0 +1,28 @@
+\begin{table}[!t]
+\centering
+\caption{Global SHAP feature importance for log10_retention_time_s.}
+\label{tab:xai_shap_importance_log10_retention_time_s}
+\footnotesize
+\begin{tabular}{lrrr}
+\toprule
+feature & mean\_abs\_shap & mean\_shap & importance\_pct \\
+\midrule
+num\_\_cbl\_ratio & 1.265 & -0.1538 & 13.43 \\
+num\_\_vdd & 0.9178 & -0.1626 & 9.743 \\
+num\_\_vblpre\_ratio & 0.9142 & -0.1405 & 9.704 \\
+num\_\_vwl\_boost & 0.8958 & -0.1950 & 9.509 \\
+num\_\_vwl\_overdrive & 0.8822 & -0.1908 & 9.365 \\
+num\_\_temperature\_c & 0.7672 & -0.1223 & 8.144 \\
+num\_\_t\_write\_pulse & 0.6544 & -0.4349 & 6.947 \\
+num\_\_cs & 0.4091 & 0.008663 & 4.343 \\
+num\_\_vgs\_retention & 0.3168 & -0.07265 & 3.363 \\
+num\_\_wacc & 0.2813 & -0.004739 & 2.986 \\
+cat\_\_corner\_TT & 0.2441 & 0.2441 & 2.591 \\
+num\_\_inv\_thermal\_v & 0.2410 & -0.05728 & 2.558 \\
+cat\_\_corner\_FS & 0.2284 & 0.2284 & 2.424 \\
+cat\_\_corner\_FF & 0.2240 & 0.2240 & 2.378 \\
+num\_\_lacc & 0.1527 & 0.02891 & 1.621 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Explainer: PermutationExplainer (model-agnostic).
+\end{table}

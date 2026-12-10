@@ -1,0 +1,33 @@
+\begin{table}[!t]
+\centering
+\caption{SHAP importance (% of total attribution) of each design variable across all modelled responses.}
+\label{tab:xai_importance_matrix_main}
+\footnotesize
+\begin{tabular}{lrrrrrrr}
+\toprule
+feature & energy\_per\_access\_fj & log10\_retention\_time\_s & log10\_total\_power\_nw & read\_delay\_ns & read\_margin\_mv & write\_efficiency & mean\_importance\_pct \\
+\midrule
+num\_\_vdd & 14.56 & 9.743 & 20.90 & 21.17 & 10.68 & 4.790 & 13.64 \\
+num\_\_vwl\_boost & -- & 9.509 & 3.760 & -- & 6.539 & 21.38 & 10.30 \\
+num\_\_vwl\_overdrive & -- & 9.365 & -- & 1.773 & 4.497 & 20.21 & 8.960 \\
+num\_\_charge\_share\_ratio & 12.51 & -- & 8.421 & 6.044 & 6.503 & -- & 8.369 \\
+num\_\_signal\_charge\_c & 9.425 & -- & 6.996 & -- & -- & -- & 8.210 \\
+num\_\_t\_write\_pulse & -- & 6.947 & -- & -- & 4.362 & 13.12 & 8.143 \\
+num\_\_cbl\_ratio & 2.767 & 13.43 & 2.501 & 5.119 & 13.50 & 1.389 & 6.451 \\
+num\_\_vblpre\_ratio & 4.658 & 9.704 & 6.033 & 4.104 & 6.614 & -- & 6.223 \\
+num\_\_sa\_drive\_ratio & 7.543 & -- & 5.733 & 3.338 & -- & -- & 5.538 \\
+num\_\_vgs\_retention & 4.160 & 3.363 & 5.930 & 8.096 & 4.317 & -- & 5.173 \\
+num\_\_stored\_charge\_c & 8.730 & -- & 4.825 & -- & -- & 1.574 & 5.043 \\
+num\_\_cs & 2.601 & 4.343 & 3.004 & 9.025 & 4.125 & 5.852 & 4.825 \\
+num\_\_wsan & 3.856 & -- & 5.265 & 4.798 & -- & -- & 4.640 \\
+num\_\_vwl\_low & 2.856 & -- & 3.740 & 6.070 & -- & -- & 4.222 \\
+num\_\_temperature\_c & 2.556 & 8.144 & -- & -- & 3.556 & 2.541 & 4.199 \\
+num\_\_sa\_aspect & 3.749 & -- & 3.096 & 4.701 & -- & -- & 3.848 \\
+cat\_\_corner\_FF & 2.456 & 2.378 & 3.256 & 5.127 & 4.032 & 4.315 & 3.594 \\
+num\_\_inv\_thermal\_v & -- & 2.558 & -- & 3.702 & -- & 3.209 & 3.156 \\
+num\_\_wacc & -- & 2.986 & -- & -- & -- & -- & 2.986 \\
+cat\_\_corner\_FS & 2.244 & 2.424 & -- & -- & 3.784 & 2.950 & 2.850 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Blank entries mean the feature did not enter that response's top-15 ranking.
+\end{table}

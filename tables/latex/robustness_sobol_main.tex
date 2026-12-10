@@ -1,0 +1,65 @@
+\begin{table}[!t]
+\centering
+\caption{Sobol' first-order and total-effect sensitivity indices.}
+\label{tab:robustness_sobol_main}
+\footnotesize
+\begin{tabular}{llrrr}
+\toprule
+response & variable & S1 & ST & interaction \\
+\midrule
+retention\_time\_s & vblpre\_ratio & 0.2304 & 0.3359 & 0.1054 \\
+retention\_time\_s & cbl\_ratio & 0.2053 & 0.3170 & 0.1117 \\
+retention\_time\_s & cs & 0.1355 & 0.2842 & 0.1486 \\
+retention\_time\_s & vwl\_boost & 0.1296 & 0.1973 & 0.06775 \\
+retention\_time\_s & vdd & 0.01484 & 0.09038 & 0.07554 \\
+retention\_time\_s & vwl\_low & 0.01903 & 0.07088 & 0.05185 \\
+retention\_time\_s & t\_write\_pulse & 0.009166 & 0.05423 & 0.04506 \\
+retention\_time\_s & wacc & -0.004239 & 0.007391 & 0.01163 \\
+retention\_time\_s & lacc & 1.197e-4 & 0.005707 & 0.005587 \\
+retention\_time\_s & wsan & -0.001910 & 0.003209 & 0.005120 \\
+retention\_time\_s & t\_sense\_delay & -3.520e-4 & 0.002493 & 0.002845 \\
+retention\_time\_s & wen\_ratio & -0.001914 & 0.002140 & 0.004054 \\
+retention\_time\_s & wsap\_ratio & -8.338e-4 & 0.001824 & 0.002657 \\
+read\_delay\_ns & vdd & 0.6101 & 0.7847 & 0.1746 \\
+read\_delay\_ns & cbl\_ratio & 0.07585 & 0.1657 & 0.08982 \\
+read\_delay\_ns & cs & 0.04489 & 0.1033 & 0.05837 \\
+read\_delay\_ns & wsan & 0.06860 & 0.1015 & 0.03286 \\
+read\_delay\_ns & vwl\_boost & -0.004093 & 0.04710 & 0.05120 \\
+read\_delay\_ns & vblpre\_ratio & 0.005782 & 0.03649 & 0.03071 \\
+read\_delay\_ns & wsap\_ratio & 0.003736 & 0.007319 & 0.003583 \\
+read\_delay\_ns & t\_write\_pulse & 0.001088 & 0.002102 & 0.001014 \\
+read\_delay\_ns & wacc & -4.162e-4 & 7.316e-4 & 0.001148 \\
+read\_delay\_ns & wen\_ratio & -2.015e-4 & 4.532e-4 & 6.547e-4 \\
+read\_delay\_ns & lacc & -6.409e-4 & 4.037e-4 & 0.001045 \\
+read\_delay\_ns & vwl\_low & 2.810e-4 & 3.697e-4 & 8.862e-5 \\
+read\_delay\_ns & t\_sense\_delay & -3.364e-4 & 1.414e-4 & 4.778e-4 \\
+total\_power\_nw & vdd & 0.3516 & 0.7079 & 0.3563 \\
+total\_power\_nw & cbl\_ratio & 0.1207 & 0.3874 & 0.2667 \\
+total\_power\_nw & vblpre\_ratio & -0.003628 & 0.2884 & 0.2920 \\
+total\_power\_nw & cs & 0.1482 & 0.2646 & 0.1164 \\
+total\_power\_nw & vwl\_low & -0.006302 & 0.04977 & 0.05607 \\
+total\_power\_nw & wsan & -0.002569 & 0.04504 & 0.04761 \\
+total\_power\_nw & vwl\_boost & 0.003346 & 0.01731 & 0.01396 \\
+total\_power\_nw & t\_sense\_delay & 1.353e-4 & 0.01233 & 0.01220 \\
+total\_power\_nw & lacc & -0.005150 & 0.01063 & 0.01578 \\
+total\_power\_nw & t\_write\_pulse & -0.002385 & 0.003867 & 0.006251 \\
+total\_power\_nw & wsap\_ratio & 2.004e-4 & 0.002885 & 0.002685 \\
+total\_power\_nw & wen\_ratio & -0.001588 & 0.002485 & 0.004073 \\
+total\_power\_nw & wacc & -1.801e-4 & 0.002245 & 0.002425 \\
+read\_margin\_mv & cbl\_ratio & 0.3929 & 0.5295 & 0.1366 \\
+read\_margin\_mv & vwl\_boost & 0.1287 & 0.3907 & 0.2620 \\
+read\_margin\_mv & vblpre\_ratio & 0.06336 & 0.2552 & 0.1919 \\
+read\_margin\_mv & vdd & 0.05431 & 0.1906 & 0.1362 \\
+read\_margin\_mv & cs & -9.570e-5 & 0.05749 & 0.05759 \\
+read\_margin\_mv & t\_write\_pulse & 0.01426 & 0.02653 & 0.01228 \\
+read\_margin\_mv & wacc & 0.004234 & 0.007328 & 0.003094 \\
+read\_margin\_mv & lacc & -6.154e-4 & 0.002523 & 0.003138 \\
+read\_margin\_mv & wsan & 0.003981 & 0.001280 & 0 \\
+read\_margin\_mv & vwl\_low & 3.470e-4 & 5.306e-4 & 1.836e-4 \\
+read\_margin\_mv & t\_sense\_delay & -0.001396 & 4.438e-4 & 0.001840 \\
+read\_margin\_mv & wen\_ratio & -2.001e-4 & 4.155e-4 & 6.156e-4 \\
+read\_margin\_mv & wsap\_ratio & 5.119e-4 & 3.479e-4 & 0 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize S\_T - S\_1 is the share of variance a variable contributes through interactions rather than on its own.
+\end{table}

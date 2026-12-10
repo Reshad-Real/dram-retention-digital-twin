@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\caption{Best surrogate per response with bootstrap confidence intervals.}
+\label{tab:surrogate_best_main}
+\footnotesize
+\begin{tabular}{lllrrrrrrrlll}
+\toprule
+response & best model & family & n train & n test & test r2 & test rmse & test mae & test mape & test max\_error & test r2 95\% CI & test rmse 95\% CI & test mae 95\% CI \\
+\midrule
+log10\_retention\_time\_s & mlp\_deep & neural & 42491 & 7496 & 0.9511 & 0.9197 & 0.2175 & 47.52 & 12.28 & [0.9407, 0.9617] & [0.8324, 1.0115] & [0.1974, 0.2366] \\
+read\_delay\_ns & mlp\_deep & neural & 33374 & 5915 & 0.9894 & 0.9616 & 0.4009 & 5.357 & 22.65 & [0.9868, 0.9916] & [0.8562, 1.1015] & [0.3792, 0.4213] \\
+log10\_total\_power\_nw & mlp\_deep & neural & 42491 & 7496 & 0.9841 & 0.04953 & 0.02117 & 23.54 & 1.677 & [0.9774, 0.9884] & [0.0418, 0.0582] & [0.0202, 0.0222] \\
+read\_margin\_mv & mlp\_deep & neural & 42491 & 7496 & 0.9925 & 3.382 & 1.072 & 3.745 & 73.16 & [0.9905, 0.9944] & [2.9052, 3.9036] & [0.9970, 1.1421] \\
+\textbf{write\_efficiency} & \textbf{mlp\_deep} & \textbf{neural} & \textbf{42491} & \textbf{7496} & \textbf{0.9992} & \textbf{0.003530} & \textbf{0.002091} & \textbf{0.2611} & \textbf{0.06580} & \textbf{[0.9991, 0.9993]} & \textbf{[0.0033, 0.0038]} & \textbf{[0.0020, 0.0022]} \\
+energy\_per\_access\_fj & mlp\_deep & neural & 42491 & 7496 & 0.9967 & 2.489 & 1.129 & 4.707 & 58.06 & [0.9959, 0.9973] & [2.2171, 2.7549] & [1.0774, 1.1790] \\
+\bottomrule
+\end{tabular}
+\end{table}

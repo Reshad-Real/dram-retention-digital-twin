@@ -1,0 +1,28 @@
+\begin{table}[!t]
+\centering
+\caption{Global SHAP feature importance for write_efficiency.}
+\label{tab:xai_shap_importance_write_efficiency}
+\footnotesize
+\begin{tabular}{lrrr}
+\toprule
+feature & mean\_abs\_shap & mean\_shap & importance\_pct \\
+\midrule
+num\_\_vwl\_boost & 0.04438 & 7.016e-4 & 21.38 \\
+num\_\_vwl\_overdrive & 0.04195 & -1.865e-4 & 20.21 \\
+num\_\_t\_write\_pulse & 0.02724 & -0.01696 & 13.12 \\
+num\_\_cs & 0.01215 & -0.001705 & 5.852 \\
+num\_\_vdd & 0.009945 & -0.003716 & 4.790 \\
+cat\_\_corner\_FF & 0.008958 & 0.008958 & 4.315 \\
+num\_\_inv\_thermal\_v & 0.006662 & 5.420e-4 & 3.209 \\
+cat\_\_corner\_FS & 0.006124 & 0.006124 & 2.950 \\
+num\_\_lacc & 0.005914 & 4.198e-4 & 2.849 \\
+num\_\_temperature\_c & 0.005276 & -8.748e-4 & 2.541 \\
+num\_\_access\_aspect & 0.004834 & 1.055e-4 & 2.328 \\
+num\_\_stored\_charge\_c & 0.003269 & -3.842e-4 & 1.574 \\
+cat\_\_corner\_TT & 0.003071 & 0.003071 & 1.479 \\
+cat\_\_corner\_SF & 0.002927 & -0.001402 & 1.410 \\
+num\_\_cbl\_ratio & 0.002884 & -6.659e-4 & 1.389 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Explainer: PermutationExplainer (model-agnostic).
+\end{table}

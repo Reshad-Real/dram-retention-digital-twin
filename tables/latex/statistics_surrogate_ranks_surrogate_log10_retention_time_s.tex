@@ -1,0 +1,27 @@
+\begin{table}[!t]
+\centering
+\caption{Mean Friedman ranks of the surrogate models for log10_retention_time_s (lower is better).}
+\label{tab:statistics_surrogate_ranks_surrogate_log10_retention_time_s}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+group & mean\_rank & rank\_position \\
+\midrule
+mlp\_deep & 1 & 1 \\
+mlp & 2 & 2 \\
+catboost & 3 & 3 \\
+lightgbm & 4 & 4 \\
+hist\_gbr & 5.400 & 5 \\
+xgboost & 5.600 & 6 \\
+extra\_trees & 7 & 7 \\
+random\_forest & 8.400 & 8 \\
+poly2\_ridge & 8.600 & 9 \\
+gpr & 10.40 & 10 \\
+svr\_rbf & 10.60 & 11 \\
+knn & 12 & 12 \\
+ridge & 13.20 & 13 \\
+elasticnet & 13.80 & 14 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Friedman p = 8.135e-09; Nemenyi critical difference = 8.874 at alpha = 0.05.
+\end{table}

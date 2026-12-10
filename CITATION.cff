@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, digital twin, or framework, please cite both the paper and this repository."
+title: "Quasi-Static Retention Modeling From SPICE-Simulated Storage-Node Leakage: Digital-Twin Simulation for Large-Scale DRAM Design-Space Exploration (code and data)"
+authors:
+  - name: "Md. Reshad Al Muttaki"
+  - name: "Alvi Ibn Amzad Anil"
+  - name: "Sadia Afrin"
+  - name: "Tahmid Faiz Noor"
+  - name: "SK Tahmed Salim Rafid"
+version: "1.1.0"
+license: MIT
+repository-code: "https://github.com/Reshad-Real/dram-retention-digital-twin"
+keywords:
+  - DRAM
+  - retention
+  - digital twin
+  - surrogate model
+  - SPICE
+  - multi-objective optimization
+  - design-space exploration

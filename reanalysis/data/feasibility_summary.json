@@ -1,0 +1,56 @@
+{
+  "n_dev": 42491,
+  "n_test": 7496,
+  "positive_fraction_test": 0.8580576307363927,
+  "auc": 0.9983315915722141,
+  "average_precision": 0.9997248942327357,
+  "accuracy": 0.9827908217716115,
+  "features": [
+    "vdd",
+    "vwl_boost",
+    "vwl_low",
+    "vblpre_ratio",
+    "cs",
+    "cbl_ratio",
+    "wacc",
+    "lacc",
+    "wsan",
+    "wsap_ratio",
+    "wen_ratio",
+    "t_write_pulse",
+    "t_sense_delay",
+    "temperature_c",
+    "corner",
+    "charge_share_ratio",
+    "signal_charge_c",
+    "stored_charge_c",
+    "vwl_overdrive",
+    "vgs_retention",
+    "access_aspect",
+    "access_area",
+    "inv_thermal_v",
+    "sa_drive_ratio",
+    "sa_aspect"
+  ],
+  "twin_feasible": {
+    "n": 6432,
+    "r2": 0.7323900135268344,
+    "rmse_dec": 0.6743881472831527,
+    "median_abs_err_dec": 0.0555818061555462,
+    "p90_abs_err_dec": 0.16762562719125745
+  },
+  "twin_infeasible": {
+    "n": 1064,
+    "r2": 0.0,
+    "rmse_dec": 1.7917175985123555,
+    "median_abs_err_dec": 0.1638589252478031,
+    "p90_abs_err_dec": 0.603310355358365
+  },
+  "twin_all": {
+    "n": 7496,
+    "r2": 0.9511292495994046,
+    "rmse_dec": 0.9197362886943155,
+    "median_abs_err_dec": 0.0629336502477924,
+    "p90_abs_err_dec": 0.23904393640419652
+  }
+}

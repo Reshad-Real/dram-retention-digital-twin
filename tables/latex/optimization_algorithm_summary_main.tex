@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\centering
+\caption{Multi-objective optimiser comparison over independent runs under an identical evaluation budget.}
+\label{tab:optimization_algorithm_summary_main}
+\footnotesize
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+algorithm & label & runs & hv\_median & hv\_mean & hv\_std & igd\_plus\_median & spacing\_median & spread\_median & n\_solutions\_median & runtime\_s\_median \\
+\midrule
+\textbf{bayesian} & \textbf{Bayesian optimization (multi-objective TPE)} & \textbf{31} & \textbf{0.9409} & \textbf{0.9425} & \textbf{0.04756} & \textbf{0.1007} & \textbf{0.06146} & \textbf{1.474} & \textbf{143} & \textbf{159.7} \\
+nsga2 & NSGA-II & 31 & 0.8667 & 0.8823 & 0.07588 & 0.1073 & 0.06365 & 1.504 & 100 & 1.634 \\
+nsga3 & NSGA-III & 31 & 0.7676 & 0.7596 & 0.06428 & 0.09533 & 0.09202 & 1.281 & 35 & 1.667 \\
+de & Differential evolution & 31 & 0.2904 & 0.2889 & 0.05554 & 0.3114 & 0.2339 & 0.9381 & 7 & 1.953 \\
+pso & Particle-swarm optimization & 31 & 0.2696 & 0.2689 & 0.04716 & 0.3122 & 0.2709 & 1.015 & 6 & 1.979 \\
+moead & MOEA/D & 31 & 0.1841 & 0.1923 & 0.02766 & 0.1586 & 0.002078 & 0.03254 & 99 & 93.02 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Budget 1500 surrogate evaluations per run, 31 runs per algorithm. Hypervolume and IGD+ use a reference front built from the non-dominated union of every run.
+\end{table}

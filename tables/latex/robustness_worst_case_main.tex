@@ -1,0 +1,18 @@
+\begin{table}[!t]
+\centering
+\caption{Worst-case performance of the selected designs across the PVT corner grid, with the corner at which it occurs.}
+\label{tab:robustness_worst_case_main}
+\footnotesize
+\begin{tabular}{lrrlrrrlrrrlrrrlrr}
+\toprule
+design\_id & read\_margin\_mv\_worst & read\_margin\_mv\_margin & read\_margin\_mv\_worst\_corner & read\_margin\_mv\_worst\_temp\_c & write\_efficiency\_worst & write\_efficiency\_margin & write\_efficiency\_worst\_corner & write\_efficiency\_worst\_temp\_c & read\_delay\_ns\_worst & read\_delay\_ns\_margin & read\_delay\_ns\_worst\_corner & read\_delay\_ns\_worst\_temp\_c & retention\_time\_s\_worst & retention\_time\_s\_margin & retention\_time\_s\_worst\_corner & retention\_time\_s\_worst\_temp\_c & passes\_all\_corners \\
+\midrule
+knee\_0 & 230.6 & 205.6 & SF & 125 & 0.9124 & 0.06240 & SS & 125 & 2.535 & 27.47 & SS & 125 & 0.008693 & -0.05531 & FF & 125 & no \\
+weighted\_1 & 229.4 & 204.4 & SS & 125 & 0.9418 & 0.09183 & SS & 125 & 4.142 & 25.86 & SS & 125 & 0.01077 & -0.05323 & SF & 125 & no \\
+best\_retention\_time\_s\_2 & 202.1 & 177.1 & SS & 125 & 0.9433 & 0.09332 & SS & 125 & 4.512 & 25.49 & SS & 125 & 0.01243 & -0.05157 & FF & 125 & no \\
+best\_read\_delay\_ns\_3 & 139.8 & 114.8 & FS & -40 & 0.9789 & 0.1289 & FS & -40 & -0.02872 & 30.03 & TT & 125 & 5.175e-4 & -0.06348 & FS & 125 & no \\
+best\_total\_power\_nw\_4 & 90.16 & 65.16 & FF & 27 & 0.9887 & 0.1387 & FS & 125 & 26.58 & 3.420 & SS & 27 & 3.808e-4 & -0.06362 & SF & 125 & no \\
+best\_read\_margin\_mv\_5 & 282.4 & 257.4 & SS & -40 & 0.9666 & 0.1166 & FS & 125 & 1.327 & 28.67 & SS & 125 & 5.498e-4 & -0.06345 & TT & 125 & no \\
+\bottomrule
+\end{tabular}
+\end{table}

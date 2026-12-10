@@ -1,0 +1,191 @@
+{
+  "stage": "optimize_main",
+  "started_utc": "2026-09-04T16:33:27.370307+00:00",
+  "finished_utc": "2026-09-04T18:46:16.666383+00:00",
+  "duration_s": 7968.809087200003,
+  "status": "success",
+  "config_hash": "7fefa348ff674a2e",
+  "seeds": {
+    "master_seed": 20260723,
+    "python_random": true,
+    "numpy_legacy": true,
+    "PYTHONHASHSEED": "20260723"
+  },
+  "parameters": {
+    "problem": {
+      "n_var": 13,
+      "variables": [
+        "vdd",
+        "vwl_boost",
+        "vwl_low",
+        "vblpre_ratio",
+        "cs",
+        "cbl_ratio",
+        "wacc",
+        "lacc",
+        "wsan",
+        "wsap_ratio",
+        "wen_ratio",
+        "t_write_pulse",
+        "t_sense_delay"
+      ],
+      "n_obj": 4,
+      "objectives": [
+        "maximize retention_time_s",
+        "minimize read_delay_ns",
+        "minimize total_power_nw",
+        "maximize read_margin_mv"
+      ],
+      "n_constr": 3,
+      "constraints": [
+        "read_margin_mv min 25.0",
+        "write_efficiency min 0.85",
+        "read_delay_ns max 30.0"
+      ],
+      "condition_mode": "worst_case",
+      "conditions": [
+        {
+          "temperature_c": 27.0,
+          "corner": "TT"
+        },
+        {
+          "temperature_c": 85.0,
+          "corner": "SS"
+        },
+        {
+          "temperature_c": 125.0,
+          "corner": "SS"
+        },
+        {
+          "temperature_c": 85.0,
+          "corner": "FF"
+        }
+      ]
+    }
+  },
+  "outputs": {
+    "settings": {
+      "population_size": 100,
+      "n_generations": 15,
+      "evaluation_budget": 1500,
+      "n_runs": 31,
+      "algorithms": [
+        "nsga2",
+        "nsga3",
+        "moead",
+        "de",
+        "pso",
+        "bayesian"
+      ],
+      "constraint_penalty": 1000.0,
+      "scalarized_weight_vectors": 16,
+      "n_var": 13,
+      "variables": [
+        "vdd",
+        "vwl_boost",
+        "vwl_low",
+        "vblpre_ratio",
+        "cs",
+        "cbl_ratio",
+        "wacc",
+        "lacc",
+        "wsan",
+        "wsap_ratio",
+        "wen_ratio",
+        "t_write_pulse",
+        "t_sense_delay"
+      ],
+      "n_obj": 4,
+      "objectives": [
+        "maximize retention_time_s",
+        "minimize read_delay_ns",
+        "minimize total_power_nw",
+        "maximize read_margin_mv"
+      ],
+      "n_constr": 3,
+      "constraints": [
+        "read_margin_mv min 25.0",
+        "write_efficiency min 0.85",
+        "read_delay_ns max 30.0"
+      ],
+      "condition_mode": "worst_case",
+      "conditions": [
+        {
+          "temperature_c": 27.0,
+          "corner": "TT"
+        },
+        {
+          "temperature_c": 85.0,
+          "corner": "SS"
+        },
+        {
+          "temperature_c": 125.0,
+          "corner": "SS"
+        },
+        {
+          "temperature_c": 85.0,
+          "corner": "FF"
+        }
+      ],
+      "objective_normalization": {
+        "objectives": [
+          "maximize retention_time_s",
+          "minimize read_delay_ns",
+          "minimize total_power_nw",
+          "maximize read_margin_mv"
+        ],
+        "pooled_min": [
+          -0.01410582012127089,
+          -0.13886270385639124,
+          0.4147222625818577,
+          -284.527716547666
+        ],
+        "pooled_max": [
+          -1.9300336670404454e-05,
+          29.997590675524666,
+          29.946106121907597,
+          -41.07769526035776
+        ],
+        "reference_point_normalized": [
+          1.1,
+          1.1,
+          1.1,
+          1.1
+        ],
+        "note": "HV and IGD+ are computed on objectives normalised to [0,1] over the pooled front; reference point = nadir(1) + margin."
+      }
+    },
+    "best_algorithm": "bayesian",
+    "n_pareto": 3612,
+    "verification_median_error_pct": {
+      "retention_time_s_rel_error_pct": 9.46122251521233,
+      "read_delay_ns_rel_error_pct": 31.6006398967587,
+      "total_power_nw_rel_error_pct": 6.7152098602891,
+      "read_margin_mv_rel_error_pct": 2.0115787364629476
+    }
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_implementation": "CPython",
+    "git_revision": "<not a git repository>",
+    "packages": {
+      "python": "3.14.5",
+      "numpy": "2.4.6",
+      "scipy": "1.18.0",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.1",
+      "sklearn": "1.9.0",
+      "xgboost": "3.3.0",
+      "lightgbm": "4.7.0",
+      "catboost": "1.2.10",
+      "optuna": "4.9.0",
+      "shap": "0.52.0",
+      "pymoo": "0.6.2",
+      "PySpice": "1.5",
+      "openpyxl": "3.1.5",
+      "joblib": "1.5.3"
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,8 @@
+{
+  "campaign_best_worstcase_ms": 11.404600119441671,
+  "refined_best_worstcase_ms": 11.448876472878622,
+  "refined_best_125C_ms": 11.448876472878622,
+  "campaign_best_125C_ms": 11.404600119441671,
+  "max_change_pct": 5.926349838720535,
+  "median_change_pct": 0.39638598491822385
+}

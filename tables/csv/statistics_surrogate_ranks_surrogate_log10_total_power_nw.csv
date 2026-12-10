@@ -1,0 +1,15 @@
+group,mean_rank,rank_position
+catboost,1.4,1
+mlp_deep,1.6,2
+lightgbm,3.0,3
+mlp,4.4,4
+xgboost,5.2,5
+hist_gbr,5.4,6
+poly2_ridge,7.0,7
+gpr,8.2,8
+random_forest,9.2,9
+extra_trees,10.2,10
+svr_rbf,10.4,11
+ridge,12.0,12
+elasticnet,13.0,13
+knn,14.0,14

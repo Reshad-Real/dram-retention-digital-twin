@@ -1,0 +1,28 @@
+\begin{table}[!t]
+\centering
+\caption{Global SHAP feature importance for log10_total_power_nw.}
+\label{tab:xai_shap_importance_log10_total_power_nw}
+\footnotesize
+\begin{tabular}{lrrr}
+\toprule
+feature & mean\_abs\_shap & mean\_shap & importance\_pct \\
+\midrule
+num\_\_vdd & 0.1820 & -0.02817 & 20.90 \\
+num\_\_charge\_share\_ratio & 0.07331 & 0.01030 & 8.421 \\
+num\_\_signal\_charge\_c & 0.06090 & 0.002090 & 6.996 \\
+num\_\_vblpre\_ratio & 0.05253 & 0.007232 & 6.033 \\
+num\_\_vgs\_retention & 0.05162 & -0.002381 & 5.930 \\
+num\_\_sa\_drive\_ratio & 0.04991 & 0.01391 & 5.733 \\
+num\_\_wsan & 0.04584 & -0.009142 & 5.265 \\
+num\_\_stored\_charge\_c & 0.04201 & 3.448e-4 & 4.825 \\
+num\_\_vwl\_boost & 0.03273 & 5.951e-4 & 3.760 \\
+num\_\_vwl\_low & 0.03256 & 7.377e-4 & 3.740 \\
+cat\_\_corner\_FF & 0.02835 & 0.02835 & 3.256 \\
+num\_\_sa\_aspect & 0.02695 & -0.006788 & 3.096 \\
+num\_\_cs & 0.02615 & -0.003197 & 3.004 \\
+num\_\_cbl\_ratio & 0.02178 & 0.003837 & 2.501 \\
+cat\_\_corner\_TT & 0.01709 & 0.01693 & 1.963 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Explainer: PermutationExplainer (model-agnostic).
+\end{table}

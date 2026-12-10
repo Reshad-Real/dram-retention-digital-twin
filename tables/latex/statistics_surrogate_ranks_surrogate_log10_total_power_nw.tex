@@ -1,0 +1,27 @@
+\begin{table}[!t]
+\centering
+\caption{Mean Friedman ranks of the surrogate models for log10_total_power_nw (lower is better).}
+\label{tab:statistics_surrogate_ranks_surrogate_log10_total_power_nw}
+\footnotesize
+\begin{tabular}{lrr}
+\toprule
+group & mean\_rank & rank\_position \\
+\midrule
+catboost & 1.400 & 1 \\
+mlp\_deep & 1.600 & 2 \\
+lightgbm & 3 & 3 \\
+mlp & 4.400 & 4 \\
+xgboost & 5.200 & 5 \\
+hist\_gbr & 5.400 & 6 \\
+poly2\_ridge & 7 & 7 \\
+gpr & 8.200 & 8 \\
+random\_forest & 9.200 & 9 \\
+extra\_trees & 10.20 & 10 \\
+svr\_rbf & 10.40 & 11 \\
+ridge & 12 & 12 \\
+elasticnet & 13 & 13 \\
+knn & 14 & 14 \\
+\bottomrule
+\end{tabular}
+\\[2pt] \footnotesize Friedman p = 1.042e-08; Nemenyi critical difference = 8.874 at alpha = 0.05.
+\end{table}
